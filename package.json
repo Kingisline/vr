@@ -1,0 +1,32 @@
+{
+  "name": "videosockets",
+  "version": "1.0.0",
+  "description": "USAGE\r ```\r node server.js",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZRTChat/videosockets.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/ZRTChat/videosockets/issues"
+  },
+  "homepage": "https://github.com/ZRTChat/videosockets#readme",
+  "dependencies": {
+    "cjs": "^0.0.11",
+    "express": "^4.18.1",
+    "fluent-ffmpeg": "^2.1.3",
+    "jimp": "^1.6.0",
+    "lru-cache": "^10.4.3",
+    "opencv-build": "^0.1.9",
+    "pino": "^8.1.0",
+    "socket.io": "^4.8.1",
+    "socket.io-client": "^4.5.1"
+  }
+}
